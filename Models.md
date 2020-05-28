@@ -2,10 +2,16 @@
   - id serial pk
   - amount number
   - date timestamp
-  - categoryId number
+  - categoryId
+  - userId
 
 # Category
   - id serial pk
   - name string
   - profit boolean
-  - parentId number (categoryId)
+  - parentId (categoryId)
+  - userId
+
+# User
+  - id serial pk
+  - name string
